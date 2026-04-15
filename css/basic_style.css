@@ -1,0 +1,223 @@
+@charset "utf-8";
+
+/* common
+---------------------------------------------*/
+* {margin:0;padding:0;}
+
+a:link,a:visited {
+	color: #ffffff;
+	text-decoration:underline;
+}
+a:hover,a:active {
+	color: #d90909;
+	text-decoration:underline;
+}
+
+.impact   {font-size:20pt; font-weight:bold;}
+.impact2  {color:red;}
+.impact3  {background:yellow; color:#000;}
+#impact4  {underline;}
+.impact5  {background:#173B50; padding:2px 5px; color:#fff;}
+.impact6  {background:#f4f4f4; padding:3px; line-height:1.1;}
+.impact7  {background: #B60000; padding:2px 5px; color:#fff;}
+.style2   {color: #FF0000}
+.style3   {color: #333333}
+.style4   {color: #000000}
+
+
+img{ border: none;}
+
+/* ボタンのマウスオーバーで明るくする */
+.btn:hover {
+  filter: brightness(120%);
+}
+
+
+/* animation
+---------------------------------------------*/
+.feedInUp {
+	opacity: 0;
+	transform: translate(0,30px); 
+	-webkit-transform: translate(0,30px); 
+	transition: 1.5s;
+}
+.feedInUp_On {
+	opacity: 1.0;
+	transform: translate(0,0); 
+	-webkit-transform: translate(0,0);
+}
+
+/* layout
+---------------------------------------------*/
+
+
+/*TopIntro-Start*/
+body {
+	width: 100%;
+	height: 100%;
+	margin: 0px;
+	padding: 0px;
+	min-width: 1002px;
+	
+  background-image: url(../images/bg.jpg);
+	background-repeat: repeat;
+	background-attachment: fixed;
+	background-position: top center;
+	
+-webkit-text-size-adjust:none;
+	
+  text-align:center;
+  font-size:18px;
+  font-family: 'meiryo', 'Hiragino Kaku Gothic Pro', 'メイリオ', Meiryo, 'ＭＳ Ｐゴシック', sans-serif;
+    color: #383d5c;
+}
+
+#head1 { background: url("../images/head_01.png") no-repeat top center; height:    302px; } 
+#head2 { background: url("../images/head_02.png") no-repeat top center; height:    428px; } 
+#head3 { background: url("../images/head_03.png") no-repeat top center; height:    438px; } 
+#head4 { background: url("../images/head_04.png") no-repeat top center; height:    310px; }
+
+#head5 { background: url("../images/head_06.png") no-repeat top center; height:    396px; } 
+#head6 { background: url("../images/head_07.png") no-repeat top center; height:    676px; } 
+#head7 { background: url("../images/head_08.png") no-repeat top center; height:    546px; } 
+#head8 { background: url("../images/head_09.png") no-repeat top center; height:    491px; } 
+#head9 { background: url("../images/head_10.png") no-repeat top center; height:    683px; } 
+#head10 { background: url("../images/head_11.png") no-repeat top center; height:    656px; } 
+#head11 { background: url("../images/head_12.png") no-repeat top center; height:    805px; } 
+#head12 { background: url("../images/head_13.png") no-repeat top center; height:    572px; } 
+#head13 { background: url("../images/head_14.png") no-repeat top center; height:    692px; } 
+#head14 { background: url("../images/head_16.png") no-repeat top center; height:    385px; } 
+#head15 { background: url("../images/head_17.png") no-repeat top center; height:    482px; } 
+#head16 { background: url("../images/head_18.png") no-repeat top center; height:    582px; } 
+#head17 { background: url("../images/head_19.png") no-repeat top center; height:    603px; } 
+#head18 { background: url("../images/head_20.png") no-repeat top center; height:    497px; } 
+#head19 { background: url("../images/head_21.png") no-repeat top center; height:    591px; } 
+#head20 { background: url("../images/head_22.png") no-repeat top center; height:    620px; } 
+#head21 { background: url("../images/head_23.png") no-repeat top center; height:    474px; } 
+#head22 { background: url("../images/head_24.png") no-repeat top center; height:    603px; } 
+#head23 { background: url("../images/head_25.png") no-repeat top center; height:    615px; } 
+#head24 { background: url("../images/head_26.png") no-repeat top center; height:    499px; } 
+#head25 { background: url("../images/head_27.png") no-repeat top center; height:    579px; } 
+#head26 { background: url("../images/head_28.png") no-repeat top center; height:    648px; } 
+#head27 { background: url("../images/head_30.png") no-repeat top center; height:    685px; }
+#head28 { background: url("../images/head_31.png") no-repeat top center; height:    524px; }
+#head29 { background: url("../images/head_32.png") no-repeat top center; height:    730px; }
+#head30 { background: url("../images/head_33.png") no-repeat top center; height:    895px; }
+#head31 { background: url("../images/head_34.png") no-repeat top center; height:    396px; }
+#head32 { background: url("../images/head_35.png") no-repeat top center; height:    722px; }
+#head33 { background: url("../images/head_36.png") no-repeat top center; height:    944px; }
+#head34 { background: url("../images/head_37.png") no-repeat top center; height:    619px; }
+#head35 { background: url("../images/head_38.png") no-repeat top center; height:    666px; }
+#head36 { background: url("../images/head_39.png") no-repeat top center; height:    603px; }
+#head37 { background: url("../images/head_41.png") no-repeat top center; height:    333px; }
+#head38 { background: url("../images/head_42.png") no-repeat top center; height:    855px; }
+#head39 { background: url("../images/head_43.png") no-repeat top center; height:    306px; }
+
+#head40 { background: url("../images/head_45.png") no-repeat top center; height:    607px; }
+#head41 { background: url("../images/head_46.png") no-repeat top center; height:    790px; }
+#head42 { background: url("../images/head_47.png") no-repeat top center; height:    532px; }
+#head43 { background: url("../images/head_48.png") no-repeat top center; height:    884px; }
+
+
+#form { background: url("../images/form.png") no-repeat top center; height:    296px; } 
+
+
+
+#wrap {
+
+	background-image: url("../images/wrap.png");
+	background-repeat: repeat-y;
+	background-position: center top;
+	background-position:50% 0%;
+}
+
+#wrapform {
+
+	background-image: url("../images/wrapform.png");
+	background-repeat: repeat-y;
+	background-position: center top;
+	background-position:50% 0%;
+}
+
+
+#container {
+
+	text-align:left;
+	width:1000px;
+	margin:0 auto;
+	
+	
+}
+
+#text {
+
+	text-align:left;
+	width:850px;
+	margin:0 auto;
+	
+	
+}
+
+#textwhite {
+
+	text-align:left;
+	width:850px;
+	margin:0 auto;
+	color: #fff;
+	
+}
+
+#texts2 {
+
+	text-align:left;
+	width:750px;
+	position: relative;
+	margin-top:170px;
+	margin-left:400px;
+	
+	
+}
+
+#texts3 {
+
+	text-align:left;
+	width:850px;
+	margin-top:250px;
+	margin-left:170px;
+	
+	
+}
+
+
+.container {
+
+	text-align:left;
+	width:1200px;
+	margin:0 auto;
+	
+	
+}
+
+.white {
+  color: #fff;
+}
+
+.text-center {
+　text-align: center;
+}
+
+#footer {  
+	background-color: #135da4;
+}
+--------------------------- */
+
+ol,
+ul{
+	list-style-position: inside;
+	padding-left:10px;
+}
+ol li,
+ul li{
+	text-align:left;
+}
+
